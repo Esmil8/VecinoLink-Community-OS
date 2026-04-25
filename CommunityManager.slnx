@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CommunityManager.Application/CommunityManager.Application.csproj" />
+  <Project Path="CommunityManager.Domain/CommunityManager.Domain.csproj" />
+  <Project Path="CommunityManager.Infrastructure/CommunityManager.Infrastructure.csproj" />
+  <Project Path="CommunityManager.WebApi/CommunityManager.WebApi.csproj" />
+</Solution>

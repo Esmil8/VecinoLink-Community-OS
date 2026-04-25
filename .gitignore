@@ -1,0 +1,23 @@
+# .NET Core
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Frontend / Node (si usas)
+node_modules/
+dist/
+
+# Configuración sensible (IMPORTANTE)
+appsettings.json
+appsettings.Development.json
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
